@@ -1,0 +1,4 @@
+node_modules/
+holygrail-report.json
+dist/
+.DS_Store

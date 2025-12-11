@@ -1,0 +1,40 @@
+{
+  "name": "@autorel/holygrail",
+  "version": "0.1.6",
+  "description": "Vibecoding Holygrail — Production readiness test kit for JS/TS projects",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Autonomy-Research-Lab/holygrail.git"
+  },
+  "homepage": "https://github.com/Autonomy-Research-Lab/holygrail#readme",
+  "type": "module",
+  "bin": {
+    "holygrail": "bin/holygrail.js"
+  },
+  "scripts": {
+    "start": "node ./bin/holygrail.js",
+    "test": "echo \"No tests yet\""
+  },
+  "keywords": [
+    "production",
+    "audit",
+    "security",
+    "scanning",
+    "cli"
+  ],
+  "author": "Autonomy Research Lab <contact@autonomy-research-lab.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@babel/parser": "^7.25.0",
+    "@babel/traverse": "^7.25.0",
+    "chalk": "^5.3.0",
+    "commander": "^10.0.0",
+    "glob": "^10.2.7"
+  }
+}
